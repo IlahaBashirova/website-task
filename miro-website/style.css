@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* header */
+header {
+    border: 1px solid #F0F0F0;
+}
+ .miro-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 30px;
+ }
+ .miro-header .logo-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+ }
+.logo-nav img{
+    width: 91px;
+    height: 30px;
+}
+.logo-nav nav {
+    display: flex;
+    gap: 20px;
+}
+.logo-nav a {
+    text-decoration: none;
+    font-size: 16px;
+    color:black;
+}
+
+.login {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+}
+.login .lang {
+    display: flex;
+    align-items: center;
+    img {
+        width: 24px;
+        height: 24px;
+    }
+    gap: 5px;
+}
+.login nav {
+    display: flex;
+    gap: 20px;
+    a {
+        text-decoration: none;
+        color: black;
+    }
+}
+.login button {
+    width: 151px;
+    height: 50px;
+    background-color: #4262FF;
+    border: #4262FF;
+    color: white;
+    font-size: 16px;
+    border-radius: 24px;
+}
+/* hero-section */
+ .container {
+    max-width: 90%;
+    margin-inline: 120px;
+ }
+ .whole-class {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap : 30px;
+    padding: 60px 0;
+ }
+ .form-text {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+ }
+ .text {
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+    width: 500px;
+    h1 {
+        font-size: 48px;
+    }
+    p {
+        font-size: 18px;
+    }
+}
+.form-class {
+    input {
+        height: 48px;
+        border-radius: 32px;
+        border: 1px solid #9B99AF;
+        width: 500px;
+    }
+    input::placeholder {
+        padding: 10px;
+    }
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+    max-width: 500px;
+}
+.form-class button {
+    height: 51px;
+    background-color: #4262FF;
+    color: white;
+    font-size: 18px;
+    border: 1px solid #4262FF;
+    border-radius: 32px;
+
+}
+ .image img {
+    width: 670px;
+    height: 492.84px;
+ }
+/* COMPANIES */
+ 
+.text-companies {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+    padding: 80px 0;
+    h3 {
+      color: #0500389f;  
+    }
+    .images-comp {
+        display: flex;
+        gap: 80px;
+    }
+}
+
+@media (max-width: 1400px) {
+    .container {
+        margin-inline: 60px;
+    }
+    .image img {
+        width: 570px;
+        height: 392.84px;
+    }
+    .text {
+        width: 300px;
+    }
+    .form-class {
+        input {
+        width: 300px;
+        }
+        button {
+            width: 300px;
+        }
+    }
+    
+}
